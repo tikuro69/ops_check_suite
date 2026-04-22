@@ -69,17 +69,17 @@ Example Output
 ...snip...
 ````
 
-# Project Goal
+## Project Goal
 
 The goal of this project is to provide a simple operational entry point for checking a server's condition immediately after login.
 The first release keeps the scope small and practical.
 Additional commands may be added later, such as:
-- triage
-- web
-- log
-- Setup
+- `triage`
+- `web`
+- `log`
+- `Setup`
 
-# Setup
+## Setup
 ````bash
 python3 -m venv .venv
 source .venv/bin/activate
