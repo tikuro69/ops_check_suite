@@ -78,7 +78,6 @@ Additional commands may be added later, such as:
 - `triage`
 - `web`
 - `log`
-- `Setup`
 
 ## Setup
 ````bash
