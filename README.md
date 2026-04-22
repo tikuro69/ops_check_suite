@@ -72,6 +72,7 @@ Example Output
 ## Project Goal
 
 The goal of this project is to provide a simple operational entry point for checking a server's condition immediately after login.
+
 The first release keeps the scope small and practical.
 Additional commands may be added later, such as:
 - `triage`
