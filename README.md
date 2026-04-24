@@ -25,6 +25,12 @@ This command gathers essential operational information and outputs it in Markdow
 - Show recent error logs
 - Save the result as a Markdown report
 
+## Use case
+
+This tool is intended for the first check when logging into an unfamiliar Linux server.
+
+It helps collect basic information such as hostname, uptime, disk usage, memory usage, listening ports, and recent logs, so that the operator can quickly understand the current state of the server before making changes.
+
 ## Intended Environment
 
 This tool is intended for Linux server operations.
